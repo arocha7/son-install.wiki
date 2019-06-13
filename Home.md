@@ -4,13 +4,13 @@ This repo allows, among other features, the deployment of SONATA Service Platfor
 
 The current release match the equivalent pre-5.0 'tng-devops' repository at 'https://github.com/sonata-nfv/tng-devops/roles/sp/tasks'
 
-Due to builtin security features, all the micro-services passwords are encrypted with [Ansible Vault]()
+Due to builtin security features, all the micro-services passwords are encrypted with [Ansible Vault](https://docs.ansible.com/ansible/latest/user_guide/vault.html)
 
 1. Quick guide to deploy to the **localhost**
 
 `$ ansible-playbook utils/deploy/sp.yml -e target=localhost -v --ask-vault-pass`
 
-Look at the [asciinema](https://asciinema.org/docs/usage) record to watch a [deployment example of the SONATA SP]().
+Look at the [asciinema](https://asciinema.org/docs/usage) record to watch a [deployment example of the SONATA SP](https://asciinema.org/connect/99fd5463-5b0b-40a5-b9ed-c78fe184c790).
 
 2. Quick guide to deploy to an **Openstack** VIM
 
