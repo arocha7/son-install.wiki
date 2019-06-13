@@ -1,6 +1,10 @@
-Welcome to the wiki of 'son-install' rel +4.0 
+Welcome to the 'son-install' wiki page.
 
-This repo allows, among other features, the deployment of SONATA Service Platform (SP) in an automated way. The current release maps to 'https://github.com/sonata-nfv/tng-devops/roles/sp/tasks', ie, pre-5.0
+This repo allows, among other features, the deployment of SONATA Service Platform (SP) in an automated way. 
+
+The current release match the equivalent pre-5.0 'tng-devops' repository at 'https://github.com/sonata-nfv/tng-devops/roles/sp/tasks'
+
+Due to builtin security features, all the micro-services passwords are encrypted with [Ansible Vault]()
 
 1. Quick guide to deploy to the **localhost**
 
